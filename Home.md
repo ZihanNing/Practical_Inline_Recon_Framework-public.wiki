@@ -15,11 +15,11 @@ If you use this framework in your research, please cite:
 ---
 
 ## ⚙️ This Wiki provided the step-to-step instructions of how to use this repo
-* 0. Home | Start
-* 1. Offline test
-* 2. Inline Deployment
-* 3. Step-by-step Instruction for Developing Your Own Inline Pipeline
-* 4. Quick try-out: test with the provided demos
+0. Home | Start
+1. Offline test
+2. Inline Deployment
+3. Step-by-step Instruction for Developing Your Own Inline Pipeline
+4. Quick try-out: test with the provided demos
 
 All copyrights reserved. 
 
