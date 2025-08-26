@@ -1,1 +1,4 @@
-Welcome to the Practical_Inline_Recon_Framework-public wiki!
+Please read the Wiki pages by the order:
+
+0. Home | Start
+1. Offline test
